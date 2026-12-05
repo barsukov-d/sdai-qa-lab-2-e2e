@@ -1,0 +1,9 @@
+{
+  "name": "sdai-qa-lab-2-e2e",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "[UIW-тест] Автотесты команды к полигону заметок sdai-qa-lab-2 (отдельный репозиторий автотестов).",
+  "scripts": { "test": "playwright test --reporter=list" },
+  "devDependencies": { "@playwright/test": "1.49.1" }
+}
