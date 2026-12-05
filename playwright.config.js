@@ -5,5 +5,7 @@ const baseURL = process.env.SDAI_BASE_URL ?? process.env.BASE_URL ?? 'http://127
 export default defineConfig({
   testDir: './tests',
   reporter: 'list',
+  // Тесты делят один запущенный сервер и очищают его заметки — файлы нельзя гонять параллельно.
+  workers: 1,
   use: { baseURL },
 })
